@@ -20,14 +20,15 @@ Selected results
 
 Comparison with Teff_Kuncho:
 
-Sequence	Identity
-Teff_Magna	98.0%
-Finger Millet/Dagussa	88.0%
-Teff_new_species (66-column overlap)	84.8%
-Barley	84.7%
-Sorghum	83.3%
-Enset	74.5%
-Coffee	59.6%
+Sequence	   Identity
+Teff_Magna - 98.0%
+Finger Millet/Dagussa	 - 88.0%
+Teff_new_species (66-column overlap) -84.8%
+Barley -	84.7%
+Sorghum - 83.3%
+Enset	- 74.5%
+Coffee - 59.6%
+
 Limitations
 Time and memory are O(mn) for each pair.
 
