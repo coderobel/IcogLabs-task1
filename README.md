@@ -63,6 +63,9 @@ Barley	84.7%
 Sorghum	83.3%
 Enset	74.5%
 Coffee	59.6%
+
+
+
 Limitations
 Time and memory are O(mn) for each pair.
 Center-star is a heuristic and does not guarantee the best multiple alignment.
