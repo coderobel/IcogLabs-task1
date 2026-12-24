@@ -66,7 +66,7 @@ Coffee	59.6%
 
 
 
-Limitations
+Limitations - 
 Time and memory are O(mn) for each pair.
 Center-star is a heuristic and does not guarantee the best multiple alignment.
 Scoring values were chosen for simplicity, not fitted to biological data.
